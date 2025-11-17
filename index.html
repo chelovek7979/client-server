@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Клиент-сереверное взаимодействие</h1>
+    <main class="parent">
+        <form class="createPost div1" method="POST">
+            <h2>Создание поста</h2>
+            <p>
+                <label for="newPostTtle">Заголовок поста</label>
+                <input type="text" name="title" id="newPostTtle">
+            </p>
+            <p>
+                <label for="newPostID">Индентификатор поста</label>
+                <input type="number" name="id" id="newPostID">
+            </p> 
+            <button type="submit">
+                сохранить пост на сервер
+            </button>
+        </form>
+
+        <form class="load-post div2">
+            <h2>Поиск поста</h2>
+            <p>
+                <label for="post-id"> Индентификатор поста</label>
+                <input type="number" value="1" id="post-id">
+            </p>
+            <button >
+                Загрузить информацию с сервера
+            </button>
+        </form>
+        <div class="result div3">Output</div>
+    </main>
+
+    
+</body>
+<script src="./script.js" ></script>
+</html>
